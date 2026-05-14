@@ -12,9 +12,18 @@
   transition: all 0.3s ease;
 }
 
+.light-mode .card h2 {
+  color: #1a1a2a;
+}
+
 .light-mode .navbar {
   background-color: #4f46e5;
   color: white;
+}
+
+.light-mode code {
+  background: #dde1e7;
+  color: #1a1a2a;
 }
 
 .light-mode .card {
